@@ -1,0 +1,15 @@
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\bin\Debug\BaiTapThietKe1.exe.config
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\bin\Debug\BaiTapThietKe1.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\bin\Debug\BaiTapThietKe1.pdb
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.csproj.AssemblyReference.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai1.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai2.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai3.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmChinh.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.Properties.Resources.resources
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.csproj.GenerateResource.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.exe
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.pdb
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.exe.config
+C:\Users\LOQ\source\repos\BaiThucHanh1\BaiTapThietKe1\obj\Debug\BaiTapThietKe1.frmBai4.resources
